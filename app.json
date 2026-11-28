@@ -12,7 +12,7 @@
       "minSdkVersion": 24,
       "package": "com.beatrackfaminc.horizonfs",
       "targetSdkVersion": 36,
-      "versionCode": 1004
+      "versionCode": 2000
     },
     "extra": {
       "eas": {
@@ -21,7 +21,7 @@
     },
     "icon": "./assets/icon.png",
     "ios": {
-      "buildNumber": "1004",
+      "buildNumber": "2000",
       "bundleIdentifier": "com.beatrackfaminc.horizonfs",
       "deploymentTarget": "16.4",
       "infoPlist": {
@@ -85,7 +85,7 @@
     "scheme": "horizonfs",
     "slug": "horizonfs-flight-simulator",
     "userInterfaceStyle": "dark",
-    "version": "1.0.0",
+    "version": "2.0.0",
     "web": {
       "bundler": "metro",
       "favicon": "./assets/favicon.png"
